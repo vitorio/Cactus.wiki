@@ -1,4 +1,8 @@
-## Using your own domain
+## Route 53
+
+... ALIAS
+
+## Any DNS Provider
 
 1. Make sure your bucket has the same name as your full domain name including www eg: www.mydomain.com
 
@@ -14,4 +18,3 @@
 
     `A mydomain.com -> 174.129.25.170`
 
-## Naked domains
